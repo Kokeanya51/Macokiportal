@@ -1,0 +1,204 @@
+!DOCTYPE html>
+<html lang="en">    
+ <link rel="stylesheet" href="style.css">
+<head>
+<meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>MACOKI Clinic and Maternity Home</title>
+<meta name="description" content="MACOKI Clinic and Maternity Home - Quality Healthcare, Compassionate Care and Healthier Communities.">
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; } body { font-family: Arial, Helvetica, sans-serif; line-height: 1.7;
+background: #f6fbfa; color: #173b3a; } /* ========================= HEADER ========================== */ header { position: fixed; top: 0;
+width: 100%; z-index: 1000; background: rgba(255,255,255,0.96); box-shadow: 0 2px 15px rgba(0,0,0,0.08); } .nav-container { max-width: 1200px;
+margin: auto; display: flex; justify-content: space-between; align-items: center; padding: 15px 25px; } .logo { font-size: 20px; font-weight: bold;
+color: #087f72; } .logo span { display: block; font-size: 11px; color: #667; font-weight: normal; } nav ul { display: flex; list-style: none;
+gap: 22px; } nav a { text-decoration: none; color: #173b3a; font-weight: 600; font-size: 14px; } nav a:hover { color: #087f72; } .menu-btn {
+display: none; border: none; background: none; font-size: 28px; cursor: pointer; } /* ========================= HERO ========================== */
+.hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 130px 20px 80px; background:
+linear-gradient(rgba(0,105,92,.88), rgba(0,105,92,.88)), radial-gradient(circle at top right, #a7e8dc, #00695c); color: white; } .hero-content {
+max-width: 900px; } .hero-icon { font-size: 65px; margin-bottom: 15px; } .hero h1 { font-size: clamp(38px, 7vw, 72px); line-height: 1.05;
+margin-bottom: 20px; } .hero h2 { font-size: clamp(18px, 3vw, 28px); font-weight: normal; margin-bottom: 25px; } .tagline { font-size: 21px;
+font-style: italic; margin-bottom: 35px; } .hero-buttons { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; } .btn {
+display: inline-block; padding: 13px 25px; border-radius: 30px; text-decoration: none; font-weight: bold; transition: .3s; } .btn-primary {
+background: white; color: #087f72; } .btn-primary:hover { transform: translateY(-3px); } .btn-outline { border: 2px solid white; color: white; }
+.btn-outline:hover { background: white; color: #087f72; } /* ========================= CONTINUUM ========================== */ .continuum {
+max-width: 1100px; margin: -35px auto 70px; background: white; border-radius: 18px; padding: 25px; box-shadow: 0 8px 30px rgba(0,0,0,.1);
+display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; position: relative; z-index: 5; } .continuum span { background: #e9f8f5;
+padding: 9px 14px; border-radius: 20px; font-size: 13px; font-weight: bold; } /* ========================= GENERAL SECTIONS
+========================== */ section { padding: 90px 20px; } .container { max-width: 1150px; margin: auto; } .section-title { text-align: center;
+margin-bottom: 50px; } .section-title .small { color: #087f72; font-weight: bold; text-transform: uppercase; letter-spacing: 2px; font-size: 13px; }
+.section-title h2 { font-size: 38px; margin-top: 8px; color: #123d3a; } .section-title p { max-width: 750px; margin: 12px auto 0; color: #667; }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; } .about-box { background: white; padding: 35px;
+border-radius: 18px; box-shadow: 0 8px 25px rgba(0,0,0,.07); } .about-box h3 { color: #087f72; margin-bottom: 15px; } /* =========================
+DIRECTOR ========================== */ .director { background: #eaf7f5; } .director-card { background: white; border-radius: 22px; padding: 45px;
+max-width: 950px; margin: auto; box-shadow: 0 10px 35px rgba(0,0,0,.08); } .director-name { font-size: 30px; color: #087f72; margin-bottom: 5px; }
+.director-role { font-weight: bold; margin-bottom: 25px; color: #555; } .commitments { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px;
+margin-top: 25px; } .commitments div { background: #f2faf9; padding: 13px; border-radius: 10px; font-weight: 600; font-size: 14px; }
+/* ========================= MISSION / VISION ========================== */ .mv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; }
+.mv-card { padding: 35px; border-radius: 18px; background: white; box-shadow: 0 8px 25px rgba(0,0,0,.07); border-top: 5px solid #087f72; }
+.mv-card h3 { font-size: 25px; margin-bottom: 15px; } /* ========================= VALUES ========================== */ .values { background: #eef9f7;
+} .values-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; } .value-card { background: white; padding: 28px;
+border-radius: 16px; text-align: center; box-shadow: 0 5px 18px rgba(0,0,0,.06); transition: .3s; } .value-card:hover { transform: translateY(-5px); }
+.value-icon { font-size: 38px; margin-bottom: 10px; } .value-card h3 { color: #087f72; margin-bottom: 8px; } /* ========================= SERVICES
+========================== */ .service-category { margin-bottom: 50px; } .category-title { color: #087f72; border-left: 5px solid #087f72;
+padding-left: 15px; margin-bottom: 20px; } .services-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; } .service {
+background: white; padding: 22px; border-radius: 14px; box-shadow: 0 5px 18px rgba(0,0,0,.06); cursor: pointer; transition: .3s; } .service:hover {
+transform: translateY(-4px); } .service h3 { font-size: 17px; color: #123d3a; } .service p { display: none; margin-top: 12px; color: #667;
+font-size: 14px; } .service.active p { display: block; } /* ========================= TEAM ========================== */ .team { background: #f0f8f7;
+} .team-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; } .team-card { background: white; padding: 25px; border-radius: 15px;
+box-shadow: 0 5px 15px rgba(0,0,0,.06); } .team-card h3 { color: #087f72; margin-bottom: 10px; } .team-card ul { padding-left: 20px; }
+/* ========================= ONLINE BOOKING ========================== */ .booking { background: #00695c; color: white; } .booking .section-title h2,
+.booking .section-title p { color: white; } .booking-box { max-width: 850px; margin: auto; background: white; color: #173b3a; padding: 35px;
+border-radius: 20px; } .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; } .form-group { display: flex; flex-direction: column; }
+.form-group.full { grid-column: 1 / -1; } label { font-weight: bold; margin-bottom: 7px; } input, select, textarea { width: 100%; padding: 13px;
+border: 1px solid #ccd8d6; border-radius: 9px; font-size: 15px; font-family: inherit; } textarea { min-height: 120px; resize: vertical; }
+.submit-btn { width: 100%; margin-top: 15px; padding: 15px; border: none; border-radius: 30px; background: #087f72; color: white; font-size: 16px;
+font-weight: bold; cursor: pointer; } .submit-btn:hover { background: #065d54; } /* ========================= CONTACT ========================== */
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; } .contact-card { background: white; padding: 35px; border-radius: 18px;
+box-shadow: 0 8px 25px rgba(0,0,0,.07); } .contact-item { margin: 18px 0; } .contact-item strong { display: block; color: #087f72; } .whatsapp-btn {
+display: inline-block; margin-top: 15px; background: #087f72; color: white; text-decoration: none; padding: 12px 20px; border-radius: 25px;
+font-weight: bold; } /* ========================= FOOTER ========================== */ footer { background: #123d3a; color: white; text-align: center;
+padding: 45px 20px; } footer h2 { margin-bottom: 10px; } footer p { color: #d6eeee; } .footer-bottom { margin-top: 25px; padding-top: 20px;
+border-top: 1px solid rgba(255,255,255,.15); font-size: 13px; } /* ========================= RESPONSIVE ========================== */
+@media(max-width: 850px) { nav { display: none; position: absolute; top: 70px; left: 0; width: 100%; background: white;
+box-shadow: 0 5px 15px rgba(0,0,0,.08); } nav.active { display: block; } nav ul { flex-direction: column; padding: 20px; gap: 15px; } .menu-btn {
+display: block; } .about-grid, .mv-grid, .contact-grid { grid-template-columns: 1fr; } .values-grid, .services-grid, .team-grid {
+grid-template-columns: repeat(2,1fr); } .commitments { grid-template-columns: 1fr 1fr; } } @media(max-width: 550px) { section { padding: 65px 15px; }
+.hero { padding-left: 15px; padding-right: 15px; } .values-grid, .services-grid, .team-grid, .commitments, .form-grid { grid-template-columns: 1fr; }
+.form-group.full { grid-column: auto; } .director-card, .about-box, .mv-card, .booking-box, .contact-card { padding: 25px; } .section-title h2 {
+font-size: 30px; } .hero h1 { font-size: 42px; } }
+    </style>
+</head>
+<body>
+<!-- ========================= HEADER ========================= --> <header> <div class="nav-container"> <div class="logo"> 🏥 MACOKI
+<span>Clinic &amp; Maternity Home</span> </div> <button class="menu-btn" onclick="toggleMenu()">☰</button> <nav id="navigation"> <ul>
+<li><a href="#director">Director</a></li> <li><a href="#mission">Mission</a></li> <li><a href="#values">Values</a></li>
+<li><a href="#services">Services</a></li> <li><a href="#team">Team</a></li> <li><a href="#booking">Book Online</a></li>
+<li><a href="#contact">Contact</a></li> </ul> </nav> </div> </header> <!-- ========================= HERO ========================= -->
+<section class="hero"> <div class="hero-content"> <div class="hero-icon">🏥</div> <h1>Welcome to<br>MACOKI Clinic and<br>Maternity Home</h1> <h2>
+Quality Healthcare · Compassionate Care · Healthier Communities </h2> <p class="tagline"> "Your health, our commitment." </p>
+<div class="hero-buttons"> <a href="#booking" class="btn btn-primary"> 📅 Book an Appointment </a> <a href="#services" class="btn btn-outline">
+Explore Services </a> </div> </div> </section> <!-- ========================= HEALTHCARE CONTINUUM ========================= -->
+<div class="continuum"> <span>Prevention</span> <span>Health Promotion</span> <span>Early Detection</span> <span>Diagnosis</span>
+<span>Treatment</span> <span>Rehabilitation</span> <span>Follow-up</span> <span>Community Health</span> </div> <!-- ========================= ABOUT
+========================= --> <section id="about"> <div class="container"> <div class="section-title"> <div class="small">🌿 About MACOKI</div>
+<h2>Welcome to MACOKI</h2> <p> A patient-centred healthcare organisation committed to making quality healthcare more accessible,
+convenient and compassionate. </p> </div> <div class="about-grid"> <div class="about-box"> <h3>Our Approach</h3> <p>
+MACOKI is designed around a simple principle: healthcare should not only treat illness — it should also prevent disease, promote health
+and protect communities. </p> <br> <p> Our approach combines clinical healthcare, maternity services, public health, community
+health, diagnostics, pharmacy, nursing, midwifery, preventive healthcare, rehabilitation and appropriate specialist referral. </p> </div>
+<div class="about-box"> <h3>Patient-Centred Care</h3> <p> We aim to create an environment where individuals
+and families can receive professional healthcare guidance throughout different stages of life — from the first consultation to diagnosis,
+treatment, prevention, follow-up and health education. </p> <br> <p> <strong> MACOKI is committed to putting the patient at the centre of care.
+</strong> </p> </div> </div> </div> </section> <!-- ========================= DIRECTOR ========================= -->
+<section class="director" id="director"> <div class="container"> <div class="section-title"> <div class="small">👨‍⚕️ Meet Our Director</div>
+<h2>Leadership</h2> </div> <div class="director-card"> <h2 class="director-name"> Mr. Okeanya Kingsley Madukaibeya </h2> <p class="director-role">
+Director · Community Health Practitioner (CHP) · Public Health Practitioner (PHP) </p> <p> Mr. Okeanya Kingsley Madukaibeya is the Director
+of MACOKI Clinic and Maternity Home. </p> <br> <p> As a Community Health Practitioner and Public Health Practitioner, his professional focus includes
+primary healthcare, community health, disease prevention, health promotion, maternal and child health, health education and population health. </p>
+<br> <p> His leadership vision is to develop MACOKI into a trusted healthcare organisation where clinical
+services and public health work together to improve individual and community wellbeing. </p> <br> <p> <strong>The Director's Vision:</strong>
+To build a healthcare organisation that does more than treat sickness — one that actively promotes healthy living, prevents disease, encourages early
+detection, supports families and contributes to healthier communities. </p> <div class="commitments"> <div>Professional healthcare delivery</div>
+<div>Patient-centred care &amp; safety</div> <div>Compassion and dignity</div> <div>Health promotion</div> <div>Disease prevention</div>
+<div>Maternal &amp; child health</div> <div>Community &amp; public health</div> <div>Quality diagnostic support</div> <div>Confidentiality</div>
+</div> </div> </div> </section> <!-- ========================= MISSION / VISION ========================= --> <section id="mission">
+<div class="container"> <div class="section-title"> <div class="small">🎯 Mission &amp; Vision</div> <h2>What Drives Us</h2> </div>
+<div class="mv-grid"> <div class="mv-card"> <h3>🎯 Our Mission</h3> <p> To provide accessible, affordable, safe,
+compassionate and high-quality healthcare through a multidisciplinary approach that integrates medical care, maternity services, nursing,
+midwifery, public health, community health, diagnostics, pharmacy, preventive healthcare and appropriate referral. </p> <br> <p>
+We are committed to treating every patient with dignity, respect, compassion and confidentiality, while promoting health, preventing disease and
+contributing to healthier communities. </p> </div> <div class="mv-card"> <h3>👁️ Our Vision</h3> <p> To become a trusted and respected healthcare
+institution in Nigeria, recognized for excellence in patient care, maternity services, public health, community health, diagnostics, preventive
+healthcare and professional service delivery. </p> <br> <p> We envision a healthcare environment where
+individuals and families can conveniently access appropriate healthcare, receive professional guidance and actively participate in protecting
+and improving their health. </p> </div> </div> </div> </section> <!-- ========================= VALUES ========================= -->
+<section class="values" id="values"> <div class="container"> <div class="section-title"> <div class="small">💎 What We Stand For</div>
+<h2>Our Core Values</h2> </div> <div class="values-grid"> <div class="value-card"> <div class="value-icon">❤️</div> <h3>Compassion</h3>
+<p>We treat every patient with kindness, empathy and understanding.</p> </div> <div class="value-card"> <div class="value-icon">🩺</div>
+<h3>Professionalism</h3> <p>We maintain high standards of professional conduct.</p> </div> <div class="value-card"> <div class="value-icon">🛡️</div>
+<h3>Patient Safety</h3> <p>We place patient safety and wellbeing at the centre of our services.</p> </div> <div class="value-card">
+<div class="value-icon">🤝</div> <h3>Integrity</h3> <p>We operate with honesty, transparency and accountability.</p> </div> <div class="value-card">
+<div class="value-icon">🔐</div> <h3>Confidentiality</h3> <p>We respect the privacy of patient information.</p> </div> <div class="value-card">
+<div class="value-icon">🌍</div> <h3>Accessibility</h3> <p>We strive to make appropriate healthcare easier to access.</p> </div>
+<div class="value-card"> <div class="value-icon">👥</div> <h3>Teamwork</h3> <p>Better outcomes come from collaboration among professionals.</p> </div>
+<div class="value-card"> <div class="value-icon">💡</div> <h3>Innovation</h3> <p>We embrace appropriate technology and modern approaches.</p> </div>
+<div class="value-card"> <div class="value-icon">🏘️</div> <h3>Community Service</h3> <p>We promote disease prevention and healthier communities.</p>
+</div> </div> </div> </section> <!-- ========================= SERVICES ========================= --> <section id="services"> <div class="container">
+<div class="section-title"> <div class="small">🏥 What We Offer</div> <h2>Our Healthcare Services</h2> <p>Tap a service to read more.</p> </div>
+<div class="service-category"> <h3 class="category-title">Clinical &amp; Specialist Care</h3> <div class="services-grid">
+<div class="service" onclick="this.classList.toggle('active')"> <h3>👨‍⚕️ Medical Services</h3>
+<p>General consultations, Internal Medicine, Family Medicine, chronic disease management and appropriate referral.</p> </div>
+<div class="service" onclick="this.classList.toggle('active')"> <h3>🚑 Accident &amp; Emergency Care</h3>
+<p>Emergency assessment, first aid, stabilization, trauma and wound care, resuscitation and referral coordination.</p> </div>
+<div class="service" onclick="this.classList.toggle('active')"> <h3>👩‍⚕️ Nursing Services</h3>
+<p>Patient assessment, vital-sign monitoring, medication administration, wound care and health education.</p> </div>
+<div class="service" onclick="this.classList.toggle('active')"> <h3>🩹 Surgical Services</h3>
+<p>Surgical consultation, minor procedures, wound management and pre/post-operative care.</p> </div>
+<div class="service" onclick="this.classList.toggle('active')"> <h3>🦴 Orthopaedics &amp; Trauma</h3>
+<p>Musculoskeletal and fracture assessment, joint and spinal complaints, rehabilitation.</p> </div>
+<div class="service" onclick="this.classList.toggle('active')"> <h3>🚻 Urology</h3>
+<p>Urinary-system assessment, prostate-related consultations and specialist referral.</p> </div>
+<div class="service" onclick="this.classList.toggle('active')"> <h3>👂 ENT Services</h3>
+<p>Ear, nose, throat and sinus conditions, hearing problems and referral.</p> </div> <div class="service" onclick="this.classList.toggle('active')">
+<h3>👁️ Eye Care</h3> <p>Eye examination, vision assessment and management of appropriate eye conditions.</p> </div>
+<div class="service" onclick="this.classList.toggle('active')"> <h3>🦷 Dental Services</h3>
+<p>Dental consultation, oral hygiene education and management of common dental conditions.</p> </div> </div> </div> <div class="service-category">
+<h3 class="category-title">Maternal, Child &amp; Family Health</h3> <div class="services-grid">
+<div class="service" onclick="this.classList.toggle('active')"> <h3>🤰 Obstetrics &amp; Gynaecology</h3>
+<p>Antenatal care, labour and delivery care, postnatal care, family planning and specialist referral.</p> </div>
+<div class="service" onclick="this.classList.toggle('active')"> <h3>👩‍🍼 Midwifery Services</h3>
+<p>Antenatal education, skilled birth attendance, postnatal care and breastfeeding support.</p> </div>
+<div class="service" onclick="this.classList.toggle('active')"> <h3>👶 Paediatrics &amp; Child Health</h3>
+<p>Newborn assessment, growth monitoring, immunization support and adolescent health services.</p> </div> </div> </div> <div class="service-category">
+<h3 class="category-title">Public &amp; Community Health</h3> <div class="services-grid">
+<div class="service" onclick="this.classList.toggle('active')"> <h3>🌍 Public Health Department</h3>
+<p>Disease prevention, health promotion, maternal &amp; child public health, school and occupational health, environmental health and research.</p>
+</div> <div class="service" onclick="this.classList.toggle('active')"> <h3>🏘️ Community Health Services</h3>
+<p>Primary healthcare support, outreach, immunization support and community screening.</p> </div>
+<div class="service" onclick="this.classList.toggle('active')"> <h3>🥗 Nutrition &amp; Dietetics</h3>
+<p>Nutritional assessment, maternal and child nutrition, therapeutic diet planning.</p> </div> </div> </div> <div class="service-category">
+<h3 class="category-title">Diagnostics, Pharmacy &amp; Allied Support</h3> <div class="services-grid">
+<div class="service" onclick="this.classList.toggle('active')"> <h3>🧪 Medical Laboratory Services</h3>
+<p>Haematology, chemical pathology, microbiology, parasitology and serology/immunology.</p> </div>
+<div class="service" onclick="this.classList.toggle('active')"> <h3>🩻 Radiology &amp; Medical Imaging</h3>
+<p>X-ray and ultrasound, with referral for CT/MRI where unavailable on-site.</p> </div>
+<div class="service" onclick="this.classList.toggle('active')"> <h3>💊 Pharmacy Services</h3>
+<p>Prescription dispensing, medication counselling and pharmaceutical care.</p> </div> <div class="service" onclick="this.classList.toggle('active')">
+<h3>🧑‍🦽 Physiotherapy &amp; Rehabilitation</h3> <p>Musculoskeletal, post-injury and post-operative rehabilitation.</p> </div>
+<div class="service" onclick="this.classList.toggle('active')"> <h3>📋 Health Information &amp; Medical Records</h3>
+<p>Patient registration, medical records and confidential record management.</p> </div>
+<div class="service" onclick="this.classList.toggle('active')"> <h3>🛡️ Infection Prevention &amp; Control</h3>
+<p>Hand and environmental hygiene, sterilization and infection-control education.</p> </div> </div> </div> </div> </section>
+<!-- ========================= TEAM ========================= --> <section class="team" id="team"> <div class="container"> <div class="section-title">
+<div class="small">👥 Our People</div> <h2>Our Multidisciplinary Healthcare Team</h2> </div> <div class="team-grid"> <div class="team-card">
+<h3>Medical Team</h3> <ul> <li>Medical Doctors &amp; Physicians</li> <li>Family Physicians</li> <li>Obstetricians &amp; Gynaecologists</li>
+<li>Paediatricians</li> </ul> </div> <div class="team-card"> <h3>Nursing &amp; Community Health</h3> <ul> <li>Nurses &amp; Midwives</li>
+<li>Community Health Practitioners</li> <li>CHEWs</li> <li>Public Health Practitioners</li> </ul> </div> <div class="team-card">
+<h3>Diagnostic &amp; Pharmaceutical</h3> <ul> <li>Medical Laboratory Scientists</li> <li>Pharmacists</li> <li>Radiographers</li> </ul> </div>
+<div class="team-card"> <h3>Allied Health Professionals</h3> <ul> <li>Physiotherapists</li> <li>Nutritionists/Dietitians</li>
+<li>Dental professionals</li> <li>Medical Social Workers</li> </ul> </div> <div class="team-card"> <h3>Support Services</h3> <ul>
+<li>Emergency personnel</li> <li>Administrative personnel</li> <li>Records personnel</li> </ul> </div> </div> </div> </section>
+<!-- ========================= ONLINE BOOKING ========================= --> <section class="booking" id="booking"> <div class="container">
+<div class="section-title"> <div class="small">📅 Book Online</div> <h2>Request an Appointment</h2>
+<p>Fill in your details below and we will confirm your appointment.</p> </div> <div class="booking-box"> <form> <div class="form-grid">
+<div class="form-group"> <label for="name">Full Name</label> <input type="text" id="name" name="name" required> </div> <div class="form-group">
+<label for="phone">Phone Number</label> <input type="tel" id="phone" name="phone" required> </div> <div class="form-group">
+<label for="service">Service Needed</label> <select id="service" name="service"> <option>General Consultation</option> <option>Antenatal Care</option>
+<option>Maternity Services</option> <option>Paediatrics</option> <option>Laboratory</option> <option>Public/Community Health</option> </select> </div>
+<div class="form-group"> <label for="date">Preferred Date</label> <input type="date" id="date" name="date"> </div> <div class="form-group full">
+<label for="message">Additional Information</label> <textarea id="message" name="message"></textarea> </div> </div>
+<button type="submit" class="submit-btn">Submit Request</button> </form> </div> </div> </section> <!-- ========================= CONTACT
+========================= --> <section id="contact"> <div class="container"> <div class="section-title"> <div class="small">📞 Get in Touch</div>
+<h2>Contact MACOKI</h2> </div> <div class="contact-grid"> <div class="contact-card"> <div class="contact-item"> <strong>Director</strong>
+Mr. Okeanya Kingsley Madukaibeya (CHP, PHP) </div> <div class="contact-item"> <strong>Email</strong>
+<a href="mailto:macokiclinicandmaternityhome@gmail.com">macokiclinicandmaternityhome@gmail.com</a> </div> <div class="contact-item">
+<strong>Phone</strong> <a href="tel:+2349037277433">0903 727 7433</a><br> <a href="tel:+2347053477686">0705 347 7686</a> </div> </div>
+<div class="contact-card"> <div class="contact-item"> <strong>WhatsApp</strong> Chat with us directly for enquiries and appointment requests. </div>
+<a href="https://wa.me/2347053377686" target="_blank" rel="noopener" class="whatsapp-btn"> 💬 Chat on WhatsApp </a> </div> </div> </div> </section>
+<!-- ========================= FOOTER ========================= --> <footer> <h2>💙 MACOKI Clinic and Maternity Home</h2>
+<p>Your health. Our commitment.</p> <p>Caring for Individuals · Supporting Families · Promoting Healthier Communities</p> <div class="footer-bottom">
+MACOKI — Where Healthcare Meets Compassion. </div> </footer>
+<script>
+function toggleMenu() { document.getElementById('navigation').classList.toggle('active'); }
+</script>
+</body>
+</html>
